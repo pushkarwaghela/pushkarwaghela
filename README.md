@@ -88,7 +88,6 @@ I build end-to-end products: backend APIs, clean React frontends, and AI-powered
 | Domain | Project | What it does | Stack |
 |---|---|---|---|
 | 🌐 Full-Stack | 🎓 **[Smart Student Event & Attendance System](https://github.com/pushkarwaghela/College-Event-Management-System)** | Automates event and attendance tracking for student organizations. Demoed live to EY professionals at Edunet Demo Day. | Django, React, SQL |
-| 🌐 Full-Stack | 🔗 **VeriCampus** | Tamper-proof student record verification using blockchain and IPFS. Built for Smart India Hackathon 2025. | React, Node.js, MongoDB, IPFS |
 | 🤖 AI / GenAI | 💪 **[ArogyaMitra](https://github.com/pushkarwaghela/ArogyaMitra)** | Generative AI coach producing personalized workout and nutrition plans via LLaMA, with prompt-evaluation cycles. | React, FastAPI, SQLite, LLaMA |
 | 🤖 AI / NLP | 📄 **[Smart Document Risk Analyzer](https://github.com/pushkarwaghela/smart-document-risk-analyzer)** | NLP + OCR pipeline that detects and classifies sensitive data across 100+ documents. 🥉 3rd prize, TE Mini Project Exhibition. | Python, React, BERT, Tesseract |
 | ☁️ Cloud & Security | ☁️ **[CloudSentry AI](https://github.com/pushkarwaghela/cloudsentry-ai)** | Multi-cloud incident triage. Ingests AWS CloudTrail, GuardDuty and Azure Event Hub telemetry; autoencoder + Isolation Forest anomaly detection; LLM-generated MITRE ATT&CK-mapped summaries. | Python, PyTorch, FastAPI, React, Docker |
